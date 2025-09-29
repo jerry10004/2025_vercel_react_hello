@@ -4,7 +4,7 @@ import { Link } from "react-router-dom";
 import Loader from "../Common/Loader";
 
 const ShowUser = () => {
-  const showUserApi = "http://localhost:3000/user";
+  const showUserApi = "https://66ff38132b9aac9c997e8ebd.mockapi.io/api/oss/user";
 
   const [user, setUser] = useState([]);
   const [isLoading, setIsLoading] = useState(false);
